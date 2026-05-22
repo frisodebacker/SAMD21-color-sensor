@@ -2,6 +2,8 @@
 
 Current stage: Simple blink, requires LED added to A0. Builds and uploads via USB with bossac. Built and tested with the Adafruit QT Py SAMD21.
 
+This repository is based on commit `986acce77893d31214fa0c5e3d14af2238325b8c` from the original `pdshelley/SAMD21E` `feature/neopixel` branch.
+
 ## Build
 
 ```bash
