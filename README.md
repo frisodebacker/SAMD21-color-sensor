@@ -41,4 +41,10 @@ make clean && make
 tools/bossac/1.8.0-48-gb176eee/bossac -p cu.usbmodem1101 -e -w -v -R --offset=0x2000 .build/SAMD21E.bin
 ```
 
+Or, if you want to use `screen` to open the serial port after flashing:
+
+```bash
+screen /dev/cu.usbmodem1101 115200
+```
+
 Success: Board auto-resets and runs the sketch.
