@@ -25,6 +25,7 @@ extern void delay_busy_microseconds(unsigned int usec);
 /// be removed in favor of a Swift only approach.
 extern uint32_t _volatileRegisterReadUInt32(uintptr_t address);
 extern uint16_t _volatileRegisterReadUInt16(uintptr_t address);
+extern uint8_t _volatileRegisterReadUInt8(uintptr_t address);
 
 /// Volatile Register Read
 ///
@@ -32,6 +33,7 @@ extern uint16_t _volatileRegisterReadUInt16(uintptr_t address);
 /// be removed in favor of a Swift only approach.
 extern void _volatileRegisterWriteUInt32(uintptr_t address, uint32_t value);
 extern void _volatileRegisterWriteUInt16(uintptr_t address, uint16_t value);
+extern void _volatileRegisterWriteUInt8(uintptr_t address, uint8_t value);
 
 /// Enable GCLK0 on SERCOM0 core + SERCOM slow (see spi0_gclk.c).
 extern void spi0_enable_generic_clocks(void); // TODO: Switch to the Swift versions so this can be removed.
